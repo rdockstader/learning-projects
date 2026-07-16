@@ -1,0 +1,31 @@
+# Local .terraform directories (provider binaries, modules)
+**/.terraform/*
+
+# Terraform state files (may contain secrets in plaintext)
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Variable files that may contain secrets
+*.tfvars
+*.tfvars.json
+
+# Override files (local overrides not meant to be shared)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# Environment files with credentials
+.env
+.env.*
+!.env.example
+
+# Keep the dependency lock file (.terraform.lock.hcl) committed

@@ -1,0 +1,11 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+.idea/
+.vscode/
+
+# Note: each subproject keeps its own .gitignore for language-specific rules
+# (Python caches/venv, Rust target/, Terraform state & .terraform, Node modules).

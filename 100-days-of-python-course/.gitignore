@@ -1,0 +1,40 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Test / coverage / type-checker caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Saved data from project exercises (may contain personal credentials)
+029_passwordManager/data.json
+030_passwordImprovements/data.json
+
+# Generated output from file-handling exercises
+024_fileSystems/output/
+
+# Environment / secrets
+.env
+*.env
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+
+# OS cruft
+.DS_Store
+Thumbs.db

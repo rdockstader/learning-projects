@@ -1,0 +1,8 @@
+# Third-party packages used across the course projects.
+# Everything else is Python standard library.
+art
+colorgram.py
+pandas
+python-dotenv
+prettytable
+pyperclip

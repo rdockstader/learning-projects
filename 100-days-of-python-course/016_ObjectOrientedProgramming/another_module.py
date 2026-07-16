@@ -1,0 +1,1 @@
+another_variable = "hello from another module"
