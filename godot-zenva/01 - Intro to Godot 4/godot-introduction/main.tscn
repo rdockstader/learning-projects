@@ -1,3 +1,8 @@
 [gd_scene format=3 uid="uid://bwyptc281s380"]
 
+[ext_resource type="Texture2D" uid="uid://cd3jjm22a4e7d" path="res://Sprites/Player.png" id="1_ig7tw"]
+
 [node name="Main" type="Node2D" unique_id=617242195]
+
+[node name="Player" type="Sprite2D" parent="." unique_id=1180425148]
+texture = ExtResource("1_ig7tw")

@@ -1,0 +1,13 @@
+This is a test document
+This is a test document
+
+This is maybe a code block:
+public String GetMeAString() {
+    var str = "Hello, world":
+    Console.WriteLine(str);
+    return str;
+  }
+
+yup that was some code. So far this seems pretty good, but I don't really know what's really special about it. Hopefully I will learn soonish.
+
+
